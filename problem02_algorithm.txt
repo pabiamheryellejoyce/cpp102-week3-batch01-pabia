@@ -1,0 +1,9 @@
+ Algorithm Garden Plot Area
+
+1. Start
+2. Input length of the rectangular garden plot
+3. Input width of the rectangular garden plot
+4. Compute area = length × width
+5. Display area
+6. End
+

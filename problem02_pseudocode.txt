@@ -1,0 +1,6 @@
+Start
+    Input length of the rectangular garden plot
+    Input width of the rectangular garden plot
+    Compute area = length × width
+    Display area
+ End

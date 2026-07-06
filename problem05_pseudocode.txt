@@ -1,0 +1,7 @@
+Start
+   Input price1 and quantity1 for item 1
+   Input price2 and quantity2 for item 2
+   Input price3 and quantity3 for item 3
+   Compute totalBill = (price1 × quantity1) + (price2 × quantity2) + (price3 × quantity3)
+   Display totalBill
+ End

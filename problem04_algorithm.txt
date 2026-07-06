@@ -1,0 +1,9 @@
+Algorithm Quiz Average 
+
+1. Start
+2. Input quiz score 1
+3. Input quiz score 2
+4. Input quiz score 3
+5. Compute average = (score1 + score2 + score3) / 3
+6. Display average
+7. End

@@ -1,0 +1,8 @@
+Algorithm Weekly Wage
+
+1. Start
+2. Input hourly rate
+3. Input number of hours worked
+4. Compute gross pay = hourly rate × number of hours worked
+5. Display gross pay
+6. End

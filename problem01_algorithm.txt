@@ -1,0 +1,8 @@
+ Algorithm Snack Money Total
+
+1. Start
+2. Input num1, the allowance from Andrei's mother
+3. Input num2, the allowance from Andrei's father
+4. total ← num1 + num2
+5. Display total snack money
+6. End

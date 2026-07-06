@@ -1,0 +1,9 @@
+Algorithm Canteen Order Total
+
+ 1.Start
+ 2.Input price1 and quantity1 for item 1
+ 3.Input price2 and quantity2 for item 2
+ 4.Input price3 and quantity3 for item 3
+ 5.Compute totalBill = (price1 × quantity1) + (price2 × quantity2) + (price3 × quantity3)
+ 6.Display totalBill
+ 7.End

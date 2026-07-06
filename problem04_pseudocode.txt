@@ -1,0 +1,7 @@
+Start
+   Input quiz score 1
+   Input quiz score 2
+   Input quiz score 3
+   Compute average = (score1 + score2 + score3) / 3
+   Display average
+End

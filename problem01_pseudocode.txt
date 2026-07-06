@@ -1,0 +1,6 @@
+Start
+    Input num1, the allowance from Andrei's mother
+    Input num2, the allowance from Andrei's father
+    total ← num1 + num2
+    Display total snack money
+ End

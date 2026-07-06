@@ -1,0 +1,7 @@
+Start
+   Input hourly rate
+   Input regular hours worked
+   Compute gross pay = (hourly rate × regular hours worked) + (hourly rate × 1.5 × overtime hours worked)
+   Display gross pay
+End
+    
